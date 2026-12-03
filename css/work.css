@@ -1,0 +1,260 @@
+@charset "UTF-8";
+body {
+    background-color: #fff;
+}
+
+/* ヘッダー */
+#header {
+    width: 100%;
+    height: auto;
+    padding: 20px 80px;
+    background-color: #f1ffed;
+}
+
+#header .sub-title {
+    text-align: center;
+}
+
+#header .sub-title h1 img {
+    width: 200px;
+}
+
+/* パンくずリスト */
+.bread {
+    background-color: #fff;
+    padding: 5px 80px;
+    display: flex;
+}
+
+.bread-item + .bread-item::before {
+    content: ">";
+    margin: 0 0.5rem;
+    color: #666;;
+}
+
+.bread .bread-item a {
+    color: #007bff;
+}
+
+
+
+/* サイト画像部分 */
+.mockup {
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+.mockup img {
+    width: 37%;
+    height: auto;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    box-shadow: 0 0 20px #666;
+    transition: all 0.3s ease;
+}
+
+.mockup img:hover {
+    scale: calc(1.02);
+    box-shadow: 0 0 45px #666;
+}
+
+.visit-site {
+    width: 100%;
+    text-align: center;
+}
+
+.visit-site a {
+    display: inline-block;
+    color: #fff;
+    background-color: #ffa908;
+    border: 1px solid #ffa908;
+    border-radius: 25px;
+    padding: 10px 20px;
+    margin-top: 50px;
+    transition: all 0.3s ease;
+}
+
+.visit-site a:hover {
+    color: #ffa908;
+    background-color: #fff;
+}
+
+
+
+/* セクション共通 */
+.works-detail .section-title,
+.process .section-title {
+    text-align: center;
+}
+
+.section-title {
+    font-size: 24px;
+}
+
+
+
+/* Works説明部分 */
+.info {
+    margin-top: 80px;
+    background-color: #f1ffed;
+}
+
+.info dt {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.works-detail {
+    background-color: #f1ffed;
+    border-radius: 200px 200px 0 0;
+}
+
+
+.works-detail .info dl {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 0 24px;
+    padding: 20px 0;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+.works-detail .works-skills {
+    font-size: 0.8rem;
+}
+
+.wrapper {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto ;
+}
+
+/* 制作プロセス */
+.process {
+    background-color: #f1ffed;
+    padding-top: 120px;
+    padding-bottom: 80px;
+}
+
+
+.process .step-number {
+    font-family: "Montserrat", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #9bb89d;
+    line-height: 1;
+    display: inline;
+}
+
+.process .process-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.process .process-step {
+    display: flex;
+    gap: 24px;
+    text-align: left;
+}
+
+.process .step-content h3 {
+    font-size: 16px;
+}
+
+
+/* イメージ画像 */
+.showcase  {
+    background-color: #f1ffed;
+    padding: 80px 0;
+    border-radius: 0 0 200px 200px;
+
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.showcase .boxed-pc {
+    width: 35%;
+}
+
+.showcase .boxed-sp {
+    width: 20%;
+}
+
+.showcase img {
+    width: 100%;
+}
+
+
+/* =========================
+画面幅 画面幅 656px
+========================= */
+@media screen and (max-width: 656px){
+
+    .works-detail {
+        border-radius: 100px 100px 0 0;
+    }
+
+    .mockup img {
+        width: 80%;
+    }
+
+    .showcase  {
+        border-radius: 0 0 100px 100px;
+        display: block;
+    }
+
+    .showcase .boxed-pc,
+    .showcase .boxed-sp {
+        margin: 0 auto;
+    }
+
+    .showcase .boxed-pc{
+        width: 80%;
+    }
+
+    .showcase .boxed-sp {
+        width: 50%;
+        margin-top: 50px;
+    }
+}
+
+
+/* =========================
+画面幅 画面幅 480px
+========================= */
+@media screen and (max-width: 480px){
+    body {
+        font-size: 15px;
+    }
+
+    .works-text {
+        padding: 0 10px;
+    }
+
+    .works-detail .works-skills { 
+        font-size: 12px;
+    }
+
+    .bread {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+
+    .section-title {
+        font-size: 18px;
+    }
+
+    .works-detail .info dl {
+        display: block;
+    }
+
+    .info dt {
+        margin-bottom: 10px;
+    }
+
+    .showcase {
+        padding: 0 0 80px;
+    }
+}
