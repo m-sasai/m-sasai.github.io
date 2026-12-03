@@ -2,59 +2,128 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ABOUT | Miyuki Sasai Portfolio</title>
-    <meta name="description" content="笹井美優貴の自己紹介ページです。">
-    <link rel="icon" href="assets/images/#">
-    <link rel="stylesheet" href="../assets/css/reset.css">
-    <!-- <link rel="stylesheet" href="../assets/css/style.css"> -->
-    <link rel="stylesheet" href="../assets/css/about.css">
+    <title>私について | Miyuki's Portfolio</title>
+    <link rel="icon" href="./img/favicon.svg" type="image/x-icon">
+    <meta name="description" content="Miyuki's Portfolio「私について」の詳細ページです。">
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/work.css">
+    <link rel="stylesheet" href="./css/about.css">
 </head>
+
 <body>
-
-    <header id="header" class="wrapper">
-        <h1 class="logo">
-            <a href="../index.html"><img src="../assets/images/logo-bk.svg" alt="Miyuki Sasai Portfolio"></a>
-        </h1>
-
-        <nav class="header-nav">
-            <ul class="header-navul">
-                <li class="header-navli"><a href="#">GALLERY</a></li>
-                <li class="header-navli now-page ">ABOUT ME</li>
-                <li class="header-navli"><a href="#">CONTACT</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main class="wrapper">
-        <div id="about">
-            <h2 class="page-title">ABOUT ME</h2>
-
-            <div class="border">
-                <figure class="flex">
-                    <img src="../assets/images/dammy.png" alt="プロフィール写真">
-
-                    <figcaption>
-                        <h3 class="name">笹井　美優貴</h3>
-                        <p class="ruby">Sasai Miyuki</p>
-                        <p class="description">
-                            テキストテキストテキストテキストテキストテキスト
-                            テキストテキストテキストテキストテキストテキスト
-                            テキストテキストテキストテキストテキストテキスト
-                            テキストテキストテキストテキストテキストテキスト
-                            テキストテキストテキストテキストテキストテキスト
-                            テキストテキストテキストテキストテキストテキスト
-                            テキストテキストテキストテキストテキストテキスト
-                        </p>
-                    </figcaption>
-                </figure>
+    <header id="header">
+        <div class="sub-header">
+            <div class="sub-title">
+                <h1><a href="./index.html"><img src="./img/logo.png" alt="ささみのポートフォリオ"></a></h1>
             </div>
         </div>
+    </header>
+
+    <main>
+        <!-- パンくずリスト -->
+        <nav aria-label="bread">
+            <ol class="bread">
+                <li class="bread-item"><a href="./index.html">ホーム</a></li>
+                <li class="bread-item"  aria-current="page">私について</li>
+            </ol>
+        </nav>
+
+        <!-- 私について -->
+        <section id="aboutMe" class="section aboutMe">
+            <div class="aboutMe-container wrapper-1000">
+                <h2 class="sectionTitle kd-fx kd-fx-up">私について<span class="en">ABOUT ME</span></h2>
+                <div class="introduce kd-fx kd-fx-up">
+                    <img src="./img/profile.png" alt="プロフィール画像">
+                    <div class="introduce-container">
+                        <h3 class="sectionTitle myName">ササイ ミユキ<span class="en">MIYUKI SASAI</span></h3>
+                        <p class="introduce-text">
+                            新卒入社以来、約10年間にわたり営業事務として勤務し、書類作成やデータ管理、営業担当者への進捗確認など、幅広い業務に携わってきました。正確さとコミュニケーションを大切にし、周囲の状況を把握しながら、円滑に仕事が進むようサポートすることを心がけてきました。<br>
+                            <br>
+                            事務職として日々いろいろなシステムを使用している中で、「ここのボタン、もっとこうだったら使いやすいのではいか？」「それを自分で実現できないか？」と考えるようになったことがきっかけで、フロントエンドという分野に興味を持つようになりました。その中でも特に私の強みである「正確さ」と「細かいことにこだわる性格」が活かせるコーディングに魅力を感じています。約３ヶ月間ほど独学でコーディングについて学び、現在はHTML、CSS、JavaScript（jQuery）を使用したシンプルなWebサイトを作成することができます。<br>
+                            <br>
+                            これまでの仕事で培った責任感や粘り強さを活かし、一つひとつの技術を着実に習得しながら、見る人にとって使いやすく、分かりやすいWebサイトを制作できるよう成長していきたいと考えています。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- スキル -->
+            <div class="skill-container wrapper-1000">
+                <h3 class="sectionTitle skills kd-fx kd-fx-up">スキル<span class="en">SKILLS</span></h3>
+                <dl class="skill kd-fx kd-fx-up">
+                    <dt>HTML</dt>
+                    <dd>基本的なタグや構造を理解し、見出し・文章・画像などを適切に配置してWebページを作成できます。</dd>
+                </dl>
+                <dl class="skill kd-fx kd-fx-up">
+                    <dt>CSS / SCSS</dt>
+                    <dd>文字色や余白、画像の装飾、ホバー時のアニメーションなどを実装できます。現在はより効率的な記述を目指しSCSSについて学習しています。</dd>
+                </dl>
+                <dl class="skill kd-fx kd-fx-up">
+                    <dt>Javascript</dt>
+                    <dd>変数・関数・条件分岐などの基本的な文法構造を学習中で、不明点を調べながら簡単な動きを実装できます。</dd>
+                </dl>
+                <dl class="skill kd-fx kd-fx-up">
+                    <dt>jQuery</dt>
+                    <dd>基本的な文法を学習中で、不明点を調べながら簡単な動きを実装できます。</dd>
+                </dl>
+                <dl class="skill kd-fx kd-fx-up">
+                    <dt>Photoshop</dt>
+                    <dd>写真や画像の簡単な加工・作成ができます。</dd>
+                </dl>
+                <dl class="skill kd-fx kd-fx-up">
+                    <dt>Illustrator</dt>
+                    <dd>シンプルなロゴやワイヤーフレームの作成ができます。</dd>
+                </dl>
+            </div>
+            
+            <!-- 保有資格 -->
+            <div class="qualifications-container wrapper-1000">
+                <h3 class="sectionTitle kd-fx kd-fx-up">保有資格<span class="en">QUALIFICATIONS</span></h3>
+
+                <ul class="qualifications-list kd-fx kd-fx-up">
+                    <li>ITパスポート</li>
+                    <li>Microsoft Office Specialist Excel 365 Expert </li>
+                    <li>普通自動車第一種運転免許</li>
+                </ul>
+                    
+            </div>      
+        </section>
+
+        <!-- お問い合わせ -->
+        <section id="contact" class="section contact wrapper-1000">
+            <h2 class="sectionTitle kd-fx kd-fx-up">お問い合わせ<span class="en">Contact</span></h2>
+            <div class="letter-wrapper  wrapper">
+
+                <!-- 手紙の背景 -->
+                <div class="letter">
+                    <div class="letter-heart">❤</div>
+                </div>
+
+                <!-- お問い合わせ内容 -->
+                <div class="contact-content">
+                    
+                    <p class="text">下記メールアドレスへお気軽にお問い合わせください！</p>
+                    <p class="mail">mmsktths421@gmail.com</p>
+                </div>
+            </div>
+        </section>
+
     </main>
 
+    <!-- フッター -->
     <footer id="footer">
-        <div class="copyright"><small>&copy; copyright miyuki sasai.</small></div>
+        <small>&copy; sasami</small>
     </footer>
+
+    <!-- 上へ戻るボタン -->
+    <a class="page-top-btn" href="#header">
+        <span class="pagetop-arrow"></span>
+        <span class="to-top">TOPへ</span>
+    </a>
+
+    <!-- JavaScriptの読み込み -->
+        <script src="./js/index.js"></script>
+
 </body>
-</html>
