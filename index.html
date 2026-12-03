@@ -1,90 +1,178 @@
 <!DOCTYPE html>
-<html>
+<html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Progate</title>
-  <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miyuki's Portfolio | みゆきのポートフォリオ</title>
+    <link rel="icon" href="./img/favicon.svg" sizes="32x32">
+
+    <meta name="description" content="丁寧なものづくりと、学び続ける姿勢を大切にする、Sasamiのポートフォリオサイトです。">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
+
 <body>
-  <header>
-    <div class="container">
-      <div class="header-left">
-        <img class="logo" src="https://prog-8.com/images/html/advanced/main_logo.png">
-      </div>
-      <span class="fa fa-bars menu-icon"></span>
-      <div class="header-right">
-        <a href="#">レッスン</a>
-        <a href="#">新規登録</a>
-        <a href="#" class="login">ログイン</a>
-      </div>
-    </div>
-  </header>
-  <div class="top-wrapper">
-    <div class="container">
-      <h1>LEARN TO CODE.<br>LEARN TO BE CREATIVE.</h1>
-      <p>Progateはオンラインプログラミング学習サービスです。<br>初心者にもやさしいスライドとレッスンで、ウェブサービスを作りながらプログラミングを学んでいきましょう。</p>
-      <div class="btn-wrapper">
-        <a href="#" class="btn signup">新規登録はこちら</a>
-        <p>or</p>
-        <a href="#" class="btn facebook"><span class="fa fa-facebook"></span>Facebookで登録</a>
-        <a href="#" class="btn twitter"><span class="fa fa-twitter"></span>Twitterで登録</a>
-      </div>
-    </div>
-  </div>
-  <div class="lesson-wrapper">
-    <div class="container">
-      <div class="heading">
-        <h2>Learn Where to Get Started!</h2>
-      </div>
-      <div class="lessons">
-        <div class="lesson">
-          <div class="lesson-icon">
-            <img src="https://prog-8.com/images/html/advanced/html.png">
-            <p>HTML & CSS</p>
-          </div>
-          <p class="text-contents">ウェブページの作成に使用される言語です。HTMLとCSSを組み合わせることで、静的なページを作り上げることができます。</p>
-        </div>
-        <div class="lesson">
-          <div class="lesson-icon">
-            <img src="https://prog-8.com/images/html/advanced/jQuery.png">
-            <p>jQuery</p>
-          </div>
-          <p class="text-contents">素敵な動きを手軽に実装できるJavaScriptライブラリです。 アニメーション効果をつけたり、Ajax（エイジャックス）を使って外部ファイルを読み込んだりと色々なことができます。</p>
-        </div>
-        <div class="lesson">
-          <div class="lesson-icon">
-            <img src="https://prog-8.com/images/html/advanced/ruby.png">
-            <p>Ruby</p>
-          </div>
-          <p class="text-contents">オープンソースの動的なプログラミング言語で、 シンプルさと高い生産性を備えています。大きなWebアプリケーションから小さな日用ツールまで、さまざまなソフトウェアを作ることができます。</p>
-        </div>
-        <div class="lesson">
-          <div class="lesson-icon">
-            <img src="https://prog-8.com/images/html/advanced/php.png">
-            <p>PHP</p>
-          </div>
-          <p class="text-contents">HTMLだけではページの内容を変えることはできません。PHPはHTMLにプログラムを埋め込み、それを可能にします。</p>
-        </div>
-      </div>
-      <div class="clear"></div>
-    </div>
-  </div>
-  <div class="message-wrapper">
-    <div class="container">
-      <div class="heading">
-        <h2>さぁ、あなたもProgateでプログラミングを学んでみませんか?</h2>
-        <h3>Let's learn to code, learn to be creative!</h3>
-      </div>
-      <span class="btn message">さっそく開発する</span>
-    </div>
-  </div>
-  <footer>
-    <div class="container">
-      <img src="https://prog-8.com/images/html/advanced/footer_logo.png">
-      <p>Learn to Code, Learn to be Creative.</p>
-    </div>
-  </footer>
+    <main id="main">
+
+        <!-- メインビジュアル -->
+        <section  id="mainVisual" class="mainVisual">
+            <div class="mainConcept">
+                <h1 class="logo">
+                    <img src="./img/logo.png" alt="ささみのポートフォリオ">
+                </h1>
+
+                <p class="main-text">- お客様に寄り添いWebサイトを制作します -</p>
+
+                <nav>
+                    <ul class="nav">
+                        <li><a href="#aboutMe">私について</a></li>
+                        <li><a href="#works">制作実績</a></li>
+                        <li><a href="#contact">お問い合わせ</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </section>
+
+        <!-- 私について -->
+        <section id="aboutMe" class="section aboutMe">
+            <div class="wrapper">
+                <h2 class="sectionTitle kd-fx kd-fx-up">私について<span class="en">ABOUT ME</span></h2>
+                <div class="introduce kd-fx kd-fx-up">
+                    <img src="./img/profile.png" alt="プロフィール画像">
+                    <div class="introduce-container">
+                        <h3 class="sectionTitle myName kd-fx kd-fx-up">ササイ ミユキ<span class="en">MIYUKI SASAI</span></h3>
+                        <p class="introduce-text kd-fx kd-fx-up">
+                            新卒入社以来、約10年間にわたり営業事務として勤務し、各種書類の作成やデータ管理、営業担当者のスケジュール調整など、幅広い業務に携わってきました。<br>
+                            <br>
+                            現在はWebサイト制作に興味を持ち、HTML・CSS・JavaScriptを中心に学習を続けています。特に私の強みである「正確さ」と「細かいことにこだわる性格」を活かし、見る人にとって使いやすく、丁寧で分かりやすいコーディング、Webサイトを制作できるよう成長していきたいと考えています。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- スキル -->
+                <div class="skill-container">
+                    <h3 class="sectionTitle skills kd-fx kd-fx-up">スキル<span class="en">SKILLS</span></h3>
+                    <dl class="skill kd-fx kd-fx-up">
+                        <dt>HTML</dt>
+                        <dd>HTMLの基本的なタグや構造を理解し、見出し・文章・画像などを適切に配置してWebページを作成できます。整理整頓された見やすいコード記述を心がけています。</dd>
+                    </dl>
+                    <dl class="skill kd-fx kd-fx-up">
+                        <dt>CSS</dt>
+                        <dd>文字色や余白、画像の装飾や、ホバー時のアニメーションなどを実装できます。レスポンシブデザインに対応しています。</dd>
+                    </dl>
+                    <dl class="skill kd-fx kd-fx-up">
+                        <dt>Javascript</dt>
+                        <dd>変数・関数・条件分岐などの基本的な文法構造を理解しており、簡単な動きであれば調べながら実装できます。</dd>
+                    </dl>
+                    <dl class="skill kd-fx kd-fx-up">
+                        <dt>jQuery</dt>
+                        <dd>基本的な文法を理解しており、簡単な動きであれば調べながら実装できます。</dd>
+                    </dl>
+                </div>
+            </div>
+
+            <p class="btn kd-fx kd-fx-up"><a href="./about.html">詳細を見る</a></p>
+            
+        </section>
+
+        <!-- 制作実績 -->
+        <section id="works" class="section works">
+            <div class="wrapper">
+                <h2 class="sectionTitle kd-fx kd-fx-up">制作実績<span class="en">WORKS</span></h2>
+                <ul class="works-list">
+                    <li class="works-item kd-fx kd-fx-up">
+                        <div class="work-img">
+                            <a href="./work_1.html">
+                                <img src="./img/works_1.png" alt="cafe_森の隠れ家">
+                                <span class="work-img-text">cafe_森の隠れ家</span>
+                            </a>
+                        </div>
+
+                        <p class="works-title">飲食店サイト（複数ページ）</p>
+                        <h3 class="works-site-name">『cafe_森の隠れ家』</h3>
+                        <p class="alert">※架空の店舗</p>
+                        <p class="works-text">
+                            <span class="works-skills">HTML / CSS</span>
+                            <span class="works-skills">JavaScript</span>
+                            <span class="works-skills">jQuery</span>
+                            <span class="works-skills">レスポンシブ対応</span>
+                        </p>
+                    </li>
+                    <li class="works-item kd-fx kd-fx-up">
+                        <div class="work-img">
+                            <a href="./work_2.html">
+                                <img src="./img/works_2.png" alt="みなみこどもクリニック">
+                                <span class="work-img-text">みなみこどもクリニック</span>
+                            </a>
+                        </div>
+
+                        <p class="works-title">クリニックサイト（トップページ）</p>
+                        <h3 class="works-site-name">『みなみこどもクリニック』</h3>
+                        <p class="alert">※架空のクリニック</p>
+                        <p class="works-text">
+                            <span class="works-skills">HTML / CSS（SCSS）</span>
+                            <span class="works-skills">jQuery</span>
+                            <span class="works-skills">レスポンシブ対応</span>
+                        </p>
+                    </li>
+                    <li class="works-item kd-fx kd-fx-up">
+                        <div class="work-img">
+                            <a href="./work_3.html">
+                                <img src="./img/works_3.png" alt="Mミュージックスタジオ">
+                                <span class="work-img-text">M Music Studio</span>
+                            </a>
+                        </div>
+
+                        <p class="works-title">レンタルスタジオサイト（複数ページ）</p>
+                        <h3 class="works-site-name">『M Music Studio』</h3>
+                        <p class="alert">※架空の施設</p>
+                        <p class="works-text">
+                            <span class="works-skills">Photoshop</span>
+                            <span class="works-skills">Illustrator</span>
+                            <span class="works-skills">HTML / CSS</span>
+                            <span class="works-skills">jQuery</span>
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- お問い合わせ -->
+        <section id="contact" class="section contact">
+            <h2 class="sectionTitle kd-fx kd-fx-up">お問い合わせ<span class="en">CONTACT</span></h2>
+            <div class="letter-wrapper  wrapper">
+
+                <!-- 手紙の背景 -->
+                <div class="letter">
+                    <div class="letter-heart">❤</div>
+                </div>
+
+                <!-- お問い合わせ内容 -->
+                <div class="contact-content">
+                    <p class="text">下記メールアドレスへお気軽にお問い合わせください！</p>
+                    <p class="mail">mmsktths421@gmail.com</p>
+                </div>
+            </div>
+            
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer id="footer">
+        <small>&copy; sasami</small>
+
+    </footer>
+
+    <!-- 上へ戻るボタン -->
+    <a class="page-top-btn wrapper-1000" href="#mainVisual">
+        <span class="pagetop-arrow"></span>
+        <span class="to-top">TOPへ</span>
+    </a>
+
+    <!-- JavaScriptの読み込み -->
+        <script src="./js/index.js"></script>
+
 </body>
 </html>
+
+
