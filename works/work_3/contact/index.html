@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="M music studio のお問い合わせページです。">
+    <title>お問い合わせ | M music studio</title>
+    <link rel="shortcut icon" href="../assets/images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Francois+One&family=Noto+Sans+JP:wght@400;600&family=Open+Sans:wght@400;600&family=Playball&family=Train+One&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/reset.css">
+    <link rel="stylesheet" href="../assets/css/common.css">
+    <link rel="stylesheet" href="../assets/css/contact.css">
+</head>
+
+
+<body>
+<div class="wrapper-900">
+    <header id="header">
+            <div class="flex">
+                <!-- ロゴ-->
+                <div id="logo">
+                    <h1 class="site-title"><a href="../index.html"><img src="../assets/images/logo.png" alt="M music studio"></a></h1>
+                </div>
+
+                <!-- グローバルナビゲーション -->
+                <nav>
+                    <ul class="flex">
+                        <li><a href="../index.html">ホーム</a></li>
+                        <li><a href="index.html">ご利用の流れ</a></li>
+                        <li class="has-child" class="current"><a>スタジオ</a>
+                            <ul>
+                                <li class="child"><a href="../studio/ikebukuro.html">池袋スタジオ</a></li>
+                                <li class="child"><a href="../studio/shinjuku.html">新宿スタジオ</a></li>
+                                <li class="child"><a href="../studio/kawaguchi.html">川口スタジオ</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="../price/index.html">料金</a></li>
+                        <li><a href="../facility/index.html">施設案内</a></li>
+                        <li><a href="index.html">お問い合わせ</a></li>
+                    </ul>
+                </nav>
+
+                <div class="reserve"><a href="#">ご予約はこちらから</a></div>
+
+                <!-- ハンバーガーメニュー -->
+                <p id="hamburger">
+                    <a href="#">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </a>
+                </p>
+
+            </div>
+    </header>
+
+
+    <!-- メインビジュアル -->
+    <div id="mainvisual">
+        <h2 class="page-title">お問い合わせ</h2>
+    </div>
+
+
+
+    <main>
+        
+        <!-- お問い合わせフォーム -->
+        <section id="form" class="wrapper container">
+            <p class="main-text">
+                お電話でもお問い合わせを受け付けております。<br>
+                <span class="number"></a>0120−1234−5678</span>
+            </p>
+
+            <form action="#.php" method="post" class="color">
+            <dl>
+
+                <!-- 名前 -->
+                <div id="text-name1">
+                    <dt>1. 姓名<span>（必須）</span></dt>
+                    <dd>
+                    <label>姓<input type="text" name="name1" id="name1"></label>
+                    <label>名<input type="text" name="name1" id="name2"></label>
+                    </dd>
+
+                    <p class="alert">※必須項目です</p>
+                </div>
+
+                <!-- 名前（カタカナ） -->
+                <div id="text-name2">
+                    <dt>2. フリガナ<span>（必須）</span>※カタカナ全角</dt>
+                    
+                    <dd>
+                    <label>セイ<input type="text" name="name2" id="name3"></label>
+                    <label>メイ<input type="text" name="name2" id="name4"></label>
+                    </dd>
+
+                    <p class="alert">※必須項目です</p>
+                </div>
+
+
+                <!-- 性別 -->
+                <div id="radioSection">
+                    <dt>3. 性別</dt>
+                    
+                    <dd>
+                    <label><input type="radio" name="jender" value="女性">女性</label>
+                    <label><input type="radio" name="jender" value="男性">男性</label>
+                    <label><input type="radio" name="jender" value="その他">その他</label>
+                    </dd>
+
+                </div>
+
+
+                <!-- Eメールアドレス -->
+                <div id="text-email">
+                    <dt><label for="email">4. メールアドレス</label><span>（必須）</span>※半角英数字</dt>
+                    
+                    <dd>
+                    <input id="email" type="email" name="email">
+                    </dd>
+
+                    <p class="alert">※必須項目です</p>
+                </div>
+
+
+                <!-- 電話番号 -->
+                <div id="text-tel">
+                    <dt><label for="tel">5. 電話番号</label>（任意）※ハイフン（ - ）なし</dt>
+                    
+                    <dd>
+                    <input id="tel" type="tel" name="tel">
+                    </dd>
+
+                    <p class="alert">※必須項目です</p>
+                </div>
+
+
+                <!-- お問い合わせ種別 -->
+                <div id="type">
+                    <dt>6. お問い合わせ種別<span>（必須）</span></dt>
+                    
+                    <dd>
+                    <select name="type" class="down-btn" id="select-type">
+                        <option value="none">選択してください</option>
+                        <option value="予約について">予約について</option>
+                        <option value="支払いについて">支払いについて</option>
+                        <option value="施設について">施設について</option>
+                        <option value="料金について">料金について</option>
+                        <option value="ご利用について">ご利用について</option>
+                        <option value="その他">その他</option>
+                    </select>
+                    </dd>
+
+                    <p class="alert">※必須項目です</p>
+                </div>
+
+                <!-- お問い合わせ内容 -->
+                <div id="textareaSection">
+                    <dt><label for="message">7. お問い合わせ内容</label><span>（必須）</span></dt>
+                    
+                    <dd>
+                    <textarea id="textarea" name="message"></textarea>
+                    </dd>
+
+                    <p class="alert">※必須項目です</p>
+                </div>
+
+            </dl>
+
+            <!-- 送信ボタン -->
+            <div class="btn"><button id="submit">送信する</button></div>
+            </form>
+        </section>
+
+
+    </main>
+
+
+
+
+    
+
+
+
+    <!-- ご予約はこちらから -->
+    <div id="reserve">
+        <div class="reserve"><a href="#">ご予約はこちらから</a></div>
+    </div>
+
+            
+
+    <!-- SNS -->
+    <div id="sns">
+        <ul class="flex">
+            <li><a href="#"><img src="../assets/images/twitter.png" alt="twitter"></a></li>
+            <li><a href="#"><img src="../assets/images/facebook.png" alt="facebook"></a></li>
+        </ul>
+    </div>
+
+
+    <!-- フッター  -->
+    <footer id="footer" class="flex">
+            <ul class="flex">
+                <li><a href="#">会社概要</a></li>
+                <li><a href="#">個人情報保護方針</a></li>
+                <li><a href="#">採用情報</a></li>
+            </ul>
+
+            <p id="copyright">&copy; copyright M music株式会社.</p>
+
+    </footer>
+
+    
+    <!-- to topボタン -->
+        <p id="toTop" class="btn"><a href="#"><span></span></a></p>
+
+
+</div>
+</body>
+</html>
