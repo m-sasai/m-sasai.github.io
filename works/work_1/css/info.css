@@ -1,0 +1,137 @@
+@charset "utf-8";
+
+
+/*メインコンテンツ
+------------------------------------------------------*/
+#info .container {
+    max-width: 1200px;
+}
+
+#info .imgs {
+    width: 100%;
+    height: auto;
+    margin: 0 auto 40px;
+}
+
+#info .img_1 {
+    width: 100%;
+    height: 100%;
+    border-radius: 50px 50px 10px 10px;
+    margin-bottom: 1rem;
+}
+
+.img-under {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+#info .img_2, #info .img_3 {
+    width: 49%;
+    height: auto;
+}
+
+#info .img_2 {
+    border-radius: 10px 10px 10px 50px;
+}
+
+#info .img_3 {
+    border-radius: 10px 10px 50px 10px;
+}
+
+#info h3 {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#info .info-text {
+    width: 80%;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+}
+
+#info dl {
+    width: 100%;
+}
+
+.shop-list {
+    padding: 0;
+}
+
+#info .shop-list dt,
+#info .shop-list dd {
+    display: flex;
+    align-items: center;
+}
+
+#info .shop-list dt {
+    width: 20%;
+    background-color: #3C302A;
+    color: #fff;
+    justify-content: center;
+}
+
+#info .shop-list dd {
+    width: 80%;
+    background-color: rgb(245, 235, 220);
+    padding: 0.5em 1em;
+
+}
+
+#info .shop-list dd::before {
+    content: none;
+}
+
+#info .map {
+    width: 80%;
+    height: 400px;
+
+    display: block;
+    margin: 40px auto;
+
+}
+
+
+/*800px以下
+-------------------------------------*/
+@media screen and (max-width: 800px) {
+
+    #info .img_1 {
+        margin-bottom: 0.5rem;
+    }
+
+    #info .shop-list {
+        gap: 0;
+    }
+
+    #info .shop-list dt,
+    #info .shop-list dd {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #info .shop-list dt {
+        height: 2rem;
+
+    }
+
+}
+
+
+/*600px以下
+-------------------------------------*/
+@media screen and (max-width: 600px) {
+
+    #info .info-text {
+        width: 100%;
+    }
+
+    #info .map {
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+}
