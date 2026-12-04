@@ -1,0 +1,297 @@
+@charset "uft-8";
+
+* {
+    color: #451200;   
+}
+
+
+#mainvisual {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.8)), url(../images/ike-A.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#mainvisual .page-title {
+    position: absolute;
+    bottom:50px;
+    left: 0px;
+    font-size: 2rem;
+    color: #fff;
+    padding: 20px 30px;
+    /* text-shadow: 1px 1px 2px black, 0 0 1em rgb(0, 0, 0), 0 0 0.2em rgba(0, 0, 0, 0.5); */
+}
+
+.squere {
+    width: 450px;
+    height: 304px;
+    background-color: rgba(69, 18, 0, 0.2);
+    position: relative;
+}
+
+.left {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+section {
+    position: relative;
+    
+}
+
+#studio {
+    background-image: none;
+    padding-top: 50px;
+}
+
+
+.section-title {
+    text-align: left;
+    font-size: 1.6rem;
+    padding-left: 10px;
+    border-bottom: 1px solid rgba(69, 18, 0, 0.4);
+    border-left: 3px solid rgb(69, 18, 0);
+    margin-bottom: 20px;
+    height: 2rem;  
+}
+
+.section-title span {
+    position: absolute;
+    top: 0x;
+    left: 220px;
+    font-size: 0.8rem;
+    transform: rotate(-5deg);
+    font-family: 'Playball', cursive;
+}
+
+.right {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.item {
+    padding-bottom: 80px;
+}
+
+.content {
+    text-align: left;
+    padding: 0 10px 0 40px;
+    width: 40%;
+}
+
+.content.reverse {
+    padding: 0 40px 0 0;
+}
+
+.content .text {
+    margin: 0.8rem 0;
+}
+
+.item-title {
+    font-size: 2rem;
+    padding:30px 0 8px;
+    border-bottom: 1px solid rgba(69, 18, 0, 0.4);
+    font-family: 'Francois One', sans-serif;
+}
+
+.item-title span {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 1rem;
+    padding-left: 30px;
+}
+
+.item-title .color {
+    color: rgb(255, 81, 0);
+}
+
+.facility {
+    font-size: 0.7rem;
+    padding: 5px 10px;
+    background-color: #451200;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.yellow {
+    background: linear-gradient(transparent 50%,#ffe710, #fffccc, #fff34e);  
+}
+
+.rent {
+    text-align: left;
+    margin: 40px 0;
+    
+    
+}
+
+.rent p {
+    font-weight: bold;
+    color: #222;
+}
+
+.rent tr {
+    margin-bottom: 2px;
+}
+
+.rent th {
+    padding: 10px;
+    margin-right: 2px;
+    width: 200px;
+    color: #fff;
+    background-color: #444;
+    font-weight: 400;
+    border-radius: 5px 0 0 5px;
+}
+
+.rent td {
+    padding: 10px;
+    width: 500px;
+    border: 1px solid #ccc;
+    border-radius: 0 5px 5px 0;
+    color: #222;
+    background-color: #fff;
+}
+
+#access {
+    max-width: 100%;
+}
+
+#access p {
+    padding-right: 20px;
+}
+
+#access .flex {
+    justify-content: left;
+    text-align: left;
+}
+#access .section-title span {
+    position: absolute;
+    top: 100;
+    left: 140px;
+}
+
+#access .text {
+    width: 100%;
+    margin: 0 auto;
+}
+
+#access .studio-name,
+#access .info {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin:10px 0;
+    color: #222;
+}
+
+#address dt {
+    width: 30%;
+    color: #222;
+    font-weight: bold;
+}
+
+
+#address dd {
+    width: 60%;
+    color: #222;
+    padding-left: 20px;
+}
+
+
+
+@media screen and (max-width:784px){
+
+    #studio .item {
+        margin-bottom: 0;
+        padding-bottom: 50px;
+    }
+
+    #studio .reverse  {
+        flex-direction: column-reverse;
+    }
+
+    #studio .facilities {
+        padding-bottom: 20px;
+    }
+
+    .squere {
+        margin: 0 0 30px 40px;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .right {
+        width: 100%;
+        left: 20px;
+    }
+
+
+    .rent {
+        width: 80%;
+        margin: 60px 0 0;
+    }
+}
+
+    .rent th {
+        padding: 20px 0 0 0px;
+        margin-right: 2px;
+        width: 100%;
+        color: #444;
+        background-color: rgba(68, 68, 68, 0);
+    }
+
+    .rent td {
+        border-radius: 5px;
+        width: 100%;
+    }
+
+    .rent th::before {
+        content: "■";
+    }
+
+
+    #map iframe {
+        max-width: 100%;
+    }
+
+    #access .flex {
+        flex-direction: column;
+    }
+
+
+    @media screen and (max-width:561px){
+
+        .content {
+            padding-left: 0;
+        }
+
+        .squere {
+            width: 100%;
+            margin-left: 0;
+        }
+
+        .left {
+            top: 0px;
+            left: 0px;
+        }
+
+        .right {
+            top: 0px;
+            left: 0px;
+        }
+        
+        iframe {
+            height: 200px;
+        }
+    
+        
+    }

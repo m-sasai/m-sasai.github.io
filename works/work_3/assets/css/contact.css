@@ -1,0 +1,164 @@
+@charset "utf-8";
+
+/* メインビジュアル */
+
+#mainvisual {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.8)), url(../images/contact.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#mainvisual .page-title {
+    position: absolute;
+    bottom:50px;
+    left:0px;
+    font-size: 2rem;
+    color: #fff;
+    padding: 20px 30px;
+    /* text-shadow: 1px 1px 2px black, 0 0 1em rgb(0, 0, 0), 0 0 0.2em rgba(0, 0, 0, 0.5); */
+}
+
+
+
+/* お問い合わせフォーム */
+#form {
+    margin: 0px auto;
+    color: #222;
+    text-align: left;
+}
+
+#form .color {
+    background: #ffffff;
+    padding: 30px 0;
+}
+
+.main-text {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#form .main-text span.number {
+    color: #ff7b00;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+
+
+#form .section-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#form div {
+    margin: 30px;
+}
+
+#form div > dt {
+    margin-bottom: 10px;
+}
+
+#form div dt dd select {
+    padding-left: 20px;
+}
+
+#form dd {
+    padding: 0 20px;
+}
+
+#form span {
+    color: #ff0000;
+    font-size: 0.8rem;
+    vertical-align: middle;
+}
+
+#form input,
+#form select,
+#form textarea {
+    padding: 0.3rem;
+    border-color: #c5c5c5;
+    border-radius: 3px;
+}
+
+#form #text-name1 input,
+#form #text-name2 input {
+    margin: 0 5px;
+    width: 6.75rem;
+}
+
+#form input[type="email"],
+#form input[type="tel"] {
+    width: 300px;
+}
+
+#form #radioSection label {
+    margin-right: 30px;
+}
+
+#form textarea {
+    width: 100%;
+    height: 10rem;
+}
+
+#form #submit {
+    padding: 8px 50px;
+    border-radius: 10px;
+    background: #451200;
+    color: #f0f8ff;
+}
+
+#form .btn {
+    text-align: center;
+}
+
+#form #submit:hover {
+    background: #f0f8ff;
+    color: #787878;
+}
+
+#form .alert {
+    color: #ff0000;
+    font-size: 0.8rem;
+    display: none;
+}
+
+
+
+/* レスポンシブ */
+
+@media screen and (max-width: 561px) {
+
+    #form #radioSection label {
+        display: block;
+    }
+
+    #form div {
+        margin: 30px 5px;
+    }
+
+    #form dd {
+        padding: 0;
+    }
+
+    #form #name1 label,
+    #form #name2 label {
+        margin-bottom: 10px;
+    } 
+
+    #form #text-name1 input,
+    #form #text-name2 input {
+        width: 50%;
+        display: block;
+    }
+    
+    #form input[type="email"],
+    #form input[type="tel"] {
+        width: 50%;
+        display: block;
+}
+
+}
