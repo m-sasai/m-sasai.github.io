@@ -212,7 +212,8 @@ h3.sectionTitle {
 .btn {
     display: inline-block;
     margin: 80px 0 0;
-    padding: 15px 30px;
+    width: 180px;
+    height: 3rem;
     border-radius: 40px;
     border: 1px solid #5B8C0D;
     background-color: #5B8C0D;
@@ -226,6 +227,14 @@ h3.sectionTitle {
     border: 1px solid #5B8C0D;
 }
 
+.btn a {
+    display: block;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
 /* ----------------------------------
 私について
@@ -515,6 +524,7 @@ h3.sectionTitle {
     z-index: 1;
 }
 
+
 /* --------------------------------------
 フッター 
 -------------------------------------- */
@@ -725,5 +735,9 @@ html {
 
     .letter::after {
         height: 100px;
+    }
+
+    .letter-heart {
+        top: 50%;
     }
 }
