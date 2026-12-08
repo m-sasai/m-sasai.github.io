@@ -22,7 +22,6 @@
     font-size: 2rem;
     color: #fff;
     padding: 20px 30px;
-    /* text-shadow: 1px 1px 2px black, 0 0 1em rgb(0, 0, 0), 0 0 0.2em rgba(0, 0, 0, 0.5); */
 }
 
 .squere {
@@ -62,7 +61,7 @@ section {
 .section-title span {
     position: absolute;
     top: 0x;
-    left: 220px;
+    left: 238px;
     font-size: 0.8rem;
     transform: rotate(-5deg);
     font-family: 'Playball', cursive;
