@@ -84,6 +84,7 @@ a {text-decoration: none; margin: 0; padding: 0;}
 
 /* ヘッダーメニュー */
 #header-nav nav {
+    display: inline;
     height: 4.5rem;
 }
 
@@ -113,16 +114,6 @@ a {text-decoration: none; margin: 0; padding: 0;}
 .hamburger {
     display: none;
 }
-
-
-
-/*下層ページのヘッダー
--------------------------------------------*/
-#header.child-header {
-    background-color: #3C302A;
-}
-
-
 
 
 /*メインビジュアル
@@ -246,8 +237,8 @@ a {text-decoration: none; margin: 0; padding: 0;}
     border-bottom: 3px dotted #fff;
 
     position: absolute;
-    top: 110px;
-    left: 40px;
+    top: 114px;
+    left: 10%;
 }
 
 
