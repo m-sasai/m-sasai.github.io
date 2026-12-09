@@ -421,6 +421,10 @@ section:nth-child(odd) {
     gap: 2rem;
 }
 
+#menu .section-title {
+    color: #fff;
+}
+
 .menu-item {
     flex: 1; 
     width: 330px; 
